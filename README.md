@@ -44,36 +44,23 @@ I'm a Computer Science Engineering student from Kerala, India 🇮🇳
 
 ## 🏆 Achievements
 
-🏅 Top 20 Finalist – SRM Hackathon
-
-🥈 Runner-up – Ideathon Competition
-
-🥇 Winner – Business Plan Competition
-
-💼 Oasis Infobyte Web Development Intern
-
-🎓 B.Tech Computer Science Engineering Student
+- 🏅 Top 20 Finalist – SRM Hackathon
+- 🥈 Runner-up – Ideathon Competition
+- 🥇 Winner – Business Plan Competition
+- 💼 Oasis Infobyte Web Development Intern
+- 🎓 B.Tech Computer Science Engineering Student
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=pawrnami2006&show_icons=true&theme=tokyonight&hide_border=true"/>
-
+  <img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=pawrnami2006&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img width="48%" src="https://streak-stats.demolab.com?user=pawrnami2006&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=pawrnami2006&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pawrnami2006&layout=compact&theme=tokyonight&hide_border=true"/>
-
+  <img width="40%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=pawrnami2006&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -95,7 +82,5 @@ I'm a Computer Science Engineering student from Kerala, India 🇮🇳
 ---
 
 <p align="center">
-
-> 💜 *"Every project is an opportunity to learn, create, and become a better developer."*
-
+💜 <i>"Every project is an opportunity to learn, create, and become a better developer."</i>
 </p>
